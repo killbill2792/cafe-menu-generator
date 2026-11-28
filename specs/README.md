@@ -8,3 +8,6 @@
 
 - [0003 Actual menu template library and direct editing](0003-real-template-library-wysiwyg.md) — Accepted, owner-directed implementation.
 - [0004 Cinematic single-product scenes](0004-cinematic-product-scenes.md) — Accepted, owner-directed implementation.
+
+- [0005 Full native editor integration](0005-full-native-editors.md) — Infrastructure merged; owner-facing approach superseded by 0006 pending implementation.
+- [0006 Automation-first owner studio](0006-automation-first-owner-studio.md) — Option A approved; detailed design in review.
